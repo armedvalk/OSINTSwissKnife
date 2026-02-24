@@ -4,7 +4,7 @@ expertMode = true
 
 [nix]
 channel = "stable-25_05"
-packages = ["cacert", "iana-etc", "xcodebuild", "zlib"]
+packages = ["cacert", "iana-etc", "scrot", "xcodebuild", "xvfb-run", "zlib"]
 
 [workflows]
 runButton = "Project"
